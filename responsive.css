@@ -1,0 +1,41 @@
+@media (max-width: 768px) {
+
+    .header .logo img {
+        width: 80px;
+    }
+
+    .header .navbar {
+        display: grid;
+        grid-template-columns: 1fr 
+    }
+
+    .header .icons {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .home-container .content {
+
+        & h3 {
+           font-size: 50px;
+           text-align: center;
+        }
+
+        & p {
+            font-size: 26px;
+            line-height: 30px;
+        }
+    }
+
+    .address {
+
+        & iframe {
+            width: 340px;
+        }
+    }
+
+    .footer .share img {
+        width: 80px;
+        height: 80px;
+    }
+}
